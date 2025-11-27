@@ -1,9 +1,9 @@
 This is a Flutter-based mobile application designed for managing hotel information.
 It includes user authentication, complete CRUD operations for hotels, and real-time data updates using Firebase Firestore.
-The project was created for academic purposes to demonstrate Firebase integration, state management, and mobile UI development.
+It demonstrates Firebase integration, state management, and mobile UI development.
 
 Features
-==== Authentication
+==== Authentication ====
 
 Email/password registration and login
 
@@ -15,7 +15,7 @@ Firebase Authentication for secure login
 
 Automatic session handling
 
-==== Hotel Management
+==== Hotel Management ====
 
 Add detailed hotel information
 
@@ -222,8 +222,4 @@ Reservation/booking system
 
 Role-based access (admin/staff)
 
-Push notifications
-
-Multi-language support
-
-More detailed amenities
+Push notifi
