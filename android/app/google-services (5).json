@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "615102135462",
+    "project_id": "hotel-management-system-40377",
+    "storage_bucket": "hotel-management-system-40377.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:615102135462:android:c9fffcc0a6fe6ee65a8867",
+        "android_client_info": {
+          "package_name": "com.school.hotelmanagement.hotel_management_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUsILWJKR2c3HA8viyi9ZF-cq0kLa13p0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

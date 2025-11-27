@@ -1,0 +1,2 @@
+C:/Users/User/AndroidStudioProjects/hotel_management_flutter/android/app/.cxx/release/5z71q5b3/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/User/AndroidStudioProjects/hotel_management_flutter/android/app/.cxx/release/5z71q5b3/arm64-v8a/CMakeFiles/rebuild_cache.dir
